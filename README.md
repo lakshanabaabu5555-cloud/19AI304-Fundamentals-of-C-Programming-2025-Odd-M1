@@ -26,6 +26,7 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```
 #include <stdio.h>
 
 int main() {
@@ -36,6 +37,7 @@ int main() {
 
     return 0;
 }
+```
 # Output:
 <img width="1916" height="432" alt="image" src="https://github.com/user-attachments/assets/3445dae4-7fa7-48e3-80b1-ceb4fe493a73" />
 
@@ -70,6 +72,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main() {
@@ -81,7 +84,7 @@ int main() {
 
     return 0;
 }
-
+```
 # Output:
 <img width="1857" height="377" alt="image" src="https://github.com/user-attachments/assets/8fd04a74-38a3-4ab6-b8a5-1ec2f1664559" />
 
@@ -108,6 +111,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```
 #include <stdio.h>
 
 int main() {
@@ -123,6 +127,7 @@ int main() {
 
     return 0;
 }
+```
 
 # Output:
 <img width="1847" height="487" alt="image" src="https://github.com/user-attachments/assets/2e27b7e4-72c0-4cf2-aaf4-c85325859a7f" />
@@ -166,6 +171,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main() {
@@ -192,7 +198,7 @@ int main() {
 
     return 0;
 }
-
+```
 # Output:
 <img width="1857" height="677" alt="image" src="https://github.com/user-attachments/assets/b92d45b2-ed39-4ab6-8cb0-7ddafcc8d184" />
 
@@ -240,6 +246,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main() {
@@ -257,7 +264,7 @@ int main() {
 
     return 0;
 }
-
+```
 # Output:
 <img width="1852" height="535" alt="image" src="https://github.com/user-attachments/assets/37f53db8-bb32-4dbd-89d4-0d5c9570160e" />
 
